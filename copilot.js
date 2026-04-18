@@ -183,7 +183,7 @@
 
             // 添加点击事件
             listItem.addEventListener("click", () => {
-                heading.scrollIntoView({ behavior: "smooth", block: "start" });
+                heading.closest(".group\\/user-message").scrollIntoView({ behavior: "smooth", block: "start" });
             });
 
             navContainer.appendChild(listItem);
